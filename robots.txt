@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+
+# AI 검색·답변 엔진도 인용할 수 있게 허용 (GEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://lee1597.github.io/seller-margin-demo/sitemap.xml
